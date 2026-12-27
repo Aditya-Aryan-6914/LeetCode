@@ -77,4 +77,8 @@ A collection of LeetCode questions I solved
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/0190-reverse-bits) |
+## Database
+|  |
+| ------- |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
