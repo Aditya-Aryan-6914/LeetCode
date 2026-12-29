@@ -81,6 +81,7 @@ A collection of LeetCode questions I solved
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/0182-duplicate-emails) |
+| [0584-find-customer-referee](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/0584-find-customer-referee) |
 | [1068-product-sales-analysis-i](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Aditya-Aryan-6914/LeetCode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
